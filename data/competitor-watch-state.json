@@ -130,9 +130,9 @@
       "description": "Open Audio Watermarking Tool",
       "default_branch": "master",
       "pushed_at": "2026-09-02T02:19:15Z",
-      "updated_at": "2026-11-13T09:13:58Z",
+      "updated_at": "2026-11-23T06:28:29Z",
       "archived": false,
-      "stars": 545,
+      "stars": 547,
       "latest_sha": "ff1c8ac55a97",
       "latest_message": "Merge pull request #15 from akx/split-deps",
       "latest_commit_at": "2026-09-02T02:19:15Z",
@@ -159,14 +159,14 @@
       "url": "https://github.com/themankindproject/audiofp",
       "description": "Audio fingerprinting SDK: Wang landmarks, Panako triplets, Haitsma–Kalker, streaming, file decoding, AudioSeal watermark detection.",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T13:33:46Z",
-      "updated_at": "2026-11-05T13:22:28Z",
+      "pushed_at": "2026-11-18T19:23:12Z",
+      "updated_at": "2026-11-19T16:20:11Z",
       "archived": false,
-      "stars": 12,
-      "latest_sha": "007735d446fc",
-      "latest_message": "ci: build doc snippets against the repo lockfile",
-      "latest_commit_at": "2026-11-05T13:22:19Z",
-      "latest_commit_url": "https://github.com/themankindproject/audiofp/commit/007735d446fc535db200b4cfd9daa35ce7e1a7e2"
+      "stars": 14,
+      "latest_sha": "d2107b7eee03",
+      "latest_message": "chore: release v0.4.7",
+      "latest_commit_at": "2026-11-18T18:36:26Z",
+      "latest_commit_url": "https://github.com/themankindproject/audiofp/commit/d2107b7eee034a56ee81590b24d07e8383390ab3"
     },
     "facebookresearch/audioseal": {
       "slug": "facebookresearch/audioseal",
@@ -175,9 +175,9 @@
       "description": "Localized watermarking for AI-generated speech audios, with SOTA on robustness and very fast detector",
       "default_branch": "main",
       "pushed_at": "2026-11-03T11:13:11Z",
-      "updated_at": "2026-11-12T08:14:25Z",
+      "updated_at": "2026-11-20T14:01:36Z",
       "archived": false,
-      "stars": 803,
+      "stars": 804,
       "latest_sha": "1496f7662d6a",
       "latest_message": "Update to 0.2.1 (#110)",
       "latest_commit_at": "2026-11-03T11:12:29Z",
@@ -189,14 +189,14 @@
       "url": "https://github.com/Redo-San/RedoSan-Authenticity",
       "description": "Beta tool for embedding and verifying digital authenticity in images, audio, and video using watermarks, C2PA, and steganography.",
       "default_branch": "main",
-      "pushed_at": "2026-11-16T09:31:55Z",
+      "pushed_at": "2026-11-23T13:45:11Z",
       "updated_at": "2026-11-12T03:43:11Z",
       "archived": false,
       "stars": 1,
-      "latest_sha": "ee83924d7aef",
-      "latest_message": "fix(security): harden MPA script loading and lint-staged spawns (#625)",
-      "latest_commit_at": "2026-11-13T03:42:52Z",
-      "latest_commit_url": "https://github.com/Redo-San/RedoSan-Authenticity/commit/ee83924d7aefb6e9e3df1702aedfcda9676d1642"
+      "latest_sha": "1109797b082a",
+      "latest_message": "chore(deps): bump the github-actions group with 5 updates (#633)",
+      "latest_commit_at": "2026-11-23T13:45:08Z",
+      "latest_commit_url": "https://github.com/Redo-San/RedoSan-Authenticity/commit/1109797b082a78f8880a70e1d09e82abafd90ef8"
     },
     "richardwooding/c2pa-inspector": {
       "slug": "richardwooding/c2pa-inspector",
@@ -204,7 +204,7 @@
       "url": "https://github.com/richardwooding/c2pa-inspector",
       "description": "Check whether a photo, video, audio file or PDF was AI-generated or edited since signing — full C2PA / Content Credentials validation running entirely in your browser. Pure Go compiled to WebAssembly; nothing is uploaded, no account, no tracking.",
       "default_branch": "main",
-      "pushed_at": "2026-11-16T14:55:40Z",
+      "pushed_at": "2026-11-23T17:29:26Z",
       "updated_at": "2026-09-28T04:21:27Z",
       "archived": false,
       "stars": 0,
@@ -279,7 +279,7 @@
       "url": "https://github.com/c2pa-org/softbinding-algorithm-list",
       "description": "A list of C2PA approved soft binding algorithms",
       "default_branch": "main",
-      "pushed_at": "2026-11-16T12:48:22Z",
+      "pushed_at": "2026-11-19T17:26:41Z",
       "updated_at": "2026-11-12T03:50:08Z",
       "archived": false,
       "stars": 37,
@@ -314,33 +314,33 @@
       "name": "Resemble Watermarker",
       "url": "https://www.resemble.ai/products/watermarker",
       "etag": "",
-      "last_modified": "Thu, 12 Nov 2026 09:17:53 GMT",
+      "last_modified": "Mon, 23 Nov 2026 19:19:43 GMT",
       "text_sha256": "a2d50fb61ef94f729f228011c30a48cdad59a49173d16b530b6ab3f9610a1f17",
       "visible_text_chars": 14206
     },
     "https://developers.openai.com/api/docs/guides/content-provenance": {
       "name": "OpenAI Content Provenance API",
       "url": "https://developers.openai.com/api/docs/guides/content-provenance",
-      "etag": "\"ac919a9cc13f95433fd2b8ed54fe4f91\"",
-      "last_modified": "Mon, 16 Nov 2026 17:09:42 GMT",
-      "text_sha256": "abfd5cd73d6f92ac2ed2fb2205fb4ead65fe6133b249945f1b494638417c25e4",
-      "visible_text_chars": 23767
+      "etag": "\"08b487bd4c63302b579399ac5183c30a\"",
+      "last_modified": "Mon, 23 Nov 2026 18:28:44 GMT",
+      "text_sha256": "01b552c756fbba82297ebea214203772d6127dc21f564e12d6e487ecae02f31d",
+      "visible_text_chars": 24856
     },
     "https://monad.xyz/developers/hackathons/metropolis": {
       "name": "Monad Metropolis Track 04",
       "url": "https://monad.xyz/developers/hackathons/metropolis",
-      "etag": "\"e96f770823de3eeda4d2bdee41d9a144\"",
+      "etag": "\"1451h7u8o7gfcdt\"",
       "last_modified": "",
-      "text_sha256": "73c7d9cf66f40eaf37d7e859c1986c2bb945a411989aa63085572cc81a43bc95",
-      "visible_text_chars": 15837
+      "text_sha256": "e4a449f4f498291285b7719427c8c9d1cfdb3348fabfd6f20d4f03f3e15d9b37",
+      "visible_text_chars": 15749
     },
     "https://aws.amazon.com/blogs/media/building-audio-provenance-for-ai-generated-content-at-the-source-with-aws/": {
       "name": "AWS SENTINEL audio provenance",
       "url": "https://aws.amazon.com/blogs/media/building-audio-provenance-for-ai-generated-content-at-the-source-with-aws/",
       "etag": "",
-      "last_modified": "Wed, 11 Nov 2026 00:34:03 GMT",
-      "text_sha256": "2dc51792db0d9bb411e8ec49f4977826a8dcb8b7401ce79a4f0e9c04eac07783",
-      "visible_text_chars": 21528
+      "last_modified": "Thu, 19 Nov 2026 03:30:10 GMT",
+      "text_sha256": "e2435c671d8c9e6f5bcbd30f4a4b62c9f272e0580e0e145ab5cb6e02e4083353",
+      "visible_text_chars": 21527
     },
     "https://aiwatermark.com/c2pa.html": {
       "name": "AIWatermark C2PA/conformance",
@@ -363,7 +363,7 @@
       "url": "https://chromewebstore.google.com/detail/contentlens-c2pa-validato/gdejpnjeepoffhkbcgnjdbkgpohdhmln?hl=en",
       "etag": "",
       "last_modified": "",
-      "text_sha256": "95f8e60972471af692e4469c73856e17be91ecbebf505cf1add0343580ef44da",
+      "text_sha256": "0046768e9c6037cea21283cfbf454c3c7170c3489d04a9a18f447b7fb5cd52fd",
       "visible_text_chars": 7269
     },
     "https://chromewebstore.google.com/detail/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en": {
@@ -371,8 +371,8 @@
       "url": "https://chromewebstore.google.com/detail/mjkaocdlpjmphfkjndocehcdhbigaafp?hl=en",
       "etag": "",
       "last_modified": "",
-      "text_sha256": "af29943e68a9208eeeff43904462dbc89a1769a3efa417796e2e57f2f8428409",
-      "visible_text_chars": 6204
+      "text_sha256": "7289e4d18f4757dfc26b0b647603c0a0fe6957fa98939fb9b8960b5af2a52721",
+      "visible_text_chars": 6354
     }
   },
   "search_results": {
@@ -444,6 +444,22 @@
     ],
     "AudioSeal implementations": [
       {
+        "full_name": "muclanger/kz-verify",
+        "url": "https://github.com/muclanger/kz-verify",
+        "description": "Free verifier for Tom Langer's AI labelling (EU AI Act Art. 50(2)): TrustMark / AudioSeal watermark + C2PA",
+        "pushed_at": "2026-11-19T15:55:04Z",
+        "stars": 1,
+        "query_name": "AudioSeal implementations"
+      },
+      {
+        "full_name": "themankindproject/audiofp",
+        "url": "https://github.com/themankindproject/audiofp",
+        "description": "Audio fingerprinting SDK: Wang landmarks, Panako triplets, Haitsma–Kalker, streaming, file decoding, AudioSeal watermark detection.",
+        "pushed_at": "2026-11-18T19:23:12Z",
+        "stars": 14,
+        "query_name": "AudioSeal implementations"
+      },
+      {
         "full_name": "intesurahmed/audioseal-robustness",
         "url": "https://github.com/intesurahmed/audioseal-robustness",
         "description": "Benchmarking Meta's AudioSeal audio watermark against 21 audio edits (noise, filtering, speed, cropping, MP3/AAC)",
@@ -476,14 +492,6 @@
         "query_name": "AudioSeal implementations"
       },
       {
-        "full_name": "themankindproject/audiofp",
-        "url": "https://github.com/themankindproject/audiofp",
-        "description": "Audio fingerprinting SDK: Wang landmarks, Panako triplets, Haitsma–Kalker, streaming, file decoding, AudioSeal watermark detection.",
-        "pushed_at": "2026-11-05T13:33:46Z",
-        "stars": 12,
-        "query_name": "AudioSeal implementations"
-      },
-      {
         "full_name": "Kennmarq-com/comfyui-kennmarq",
         "url": "https://github.com/Kennmarq-com/comfyui-kennmarq",
         "description": "ComfyUI nodes that mark AI pictures, songs and clips as you save them: an invisible watermark and signed C2PA Content Credentials",
@@ -496,7 +504,7 @@
         "url": "https://github.com/facebookresearch/audioseal",
         "description": "Localized watermarking for AI-generated speech audios, with SOTA on robustness and very fast detector",
         "pushed_at": "2026-11-03T11:13:11Z",
-        "stars": 803,
+        "stars": 804,
         "query_name": "AudioSeal implementations"
       },
       {
@@ -514,14 +522,6 @@
         "pushed_at": "2026-11-01T09:17:25Z",
         "stars": 0,
         "query_name": "AudioSeal implementations"
-      },
-      {
-        "full_name": "briansugrue/audioseal-watermark-detection",
-        "url": "https://github.com/briansugrue/audioseal-watermark-detection",
-        "description": "A robustness evaluation of Meta’s AudioSeal watermark detector across 100 LibriSpeech clips. Tested against lossy compression (MP3/Opus), filtering, resampling, and additive white Gaussian noise.",
-        "pushed_at": "2026-10-30T16:45:38Z",
-        "stars": 0,
-        "query_name": "AudioSeal implementations"
       }
     ],
     "Opus audio provenance projects": [
@@ -536,74 +536,18 @@
     ],
     "C2PA audio implementations": [
       {
-        "full_name": "Ch-israr/clearmark",
-        "url": "https://github.com/Ch-israr/clearmark",
-        "description": "ClearMark — remove SynthID and C2PA markers from AI images, video and audio. Flask backend + vanilla JS frontend, deployed on Render.",
-        "pushed_at": "2026-11-16T09:29:29Z",
-        "stars": 0,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "Thulfekar90/basira",
-        "url": "https://github.com/Thulfekar90/basira",
-        "description": "Explainable forensics for edited and AI-generated images, audio and video: shows where a file was changed and why.",
-        "pushed_at": "2026-11-16T07:42:53Z",
-        "stars": 0,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "CSOAI-ORG/deepfake-detector-mcp",
-        "url": "https://github.com/CSOAI-ORG/deepfake-detector-mcp",
-        "description": "🔌 Lets an MCP client analyze images, videos, and audio for deepfake manipulation artifacts. Checks metadata, provenance chains, and synthesis indicators.",
-        "pushed_at": "2026-11-16T02:17:51Z",
-        "stars": 0,
-        "query_name": "C2PA audio implementations"
-      },
-      {
         "full_name": "wiltodelta/remove-ai-watermarks",
         "url": "https://github.com/wiltodelta/remove-ai-watermarks",
-        "description": "Remove visible and invisible AI watermarks from images and video, and AI provenance metadata from images, video, and audio. Python library, CLI, and agent skill for SynthID, C2PA, EXIF, IPTC, XMP, and common generative-AI marks. By Victor Kuznetsov.",
-        "pushed_at": "2026-11-16T01:11:21Z",
-        "stars": 6411,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "Nightingale2494/Spectra-",
-        "url": "https://github.com/Nightingale2494/Spectra-",
-        "description": "SPECTRA is a local-first AI audio forensics and signal-processing workstation that inspects cryptographic provenance (C2PA & container metadata), neural-vocoder spectral fingerprints (`1–8 kHz` fakeprints), and time-localized AI music signatures (`SONICS SpecTTTra`). ",
-        "pushed_at": "2026-11-15T14:27:12Z",
-        "stars": 0,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "lars-1987/metastrip",
-        "url": "https://github.com/lars-1987/metastrip",
-        "description": "Strip metadata, C2PA Content Credentials and AI markers from photos, PDFs, Office docs, video and audio. 100% in your browser, no uploads.",
-        "pushed_at": "2026-11-15T05:38:10Z",
-        "stars": 12,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "VanguardArts/metascrub",
-        "url": "https://github.com/VanguardArts/metascrub",
-        "description": "Byte-safe audio metadata hygiene CLI — inspect, strip provenance metadata (comments, lyrics, C2PA manifests, origin URLs), re-tag credits, clean titles. MP3 & WAV. Never re-encodes audio.",
-        "pushed_at": "2026-11-14T17:59:49Z",
-        "stars": 2,
-        "query_name": "C2PA audio implementations"
-      },
-      {
-        "full_name": "cbarange/isitai",
-        "url": "https://github.com/cbarange/isitai",
-        "description": "Local, offline check for proof or signals that a text, image, audio, video or PDF was made by AI (C2PA, IPTC, generator metadata). Work in progress.",
-        "pushed_at": "2026-11-14T09:41:57Z",
-        "stars": 0,
+        "description": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.",
+        "pushed_at": "2026-11-23T18:02:53Z",
+        "stars": 6490,
         "query_name": "C2PA audio implementations"
       },
       {
         "full_name": "provemark/tracefern-image-check",
         "url": "https://github.com/provemark/tracefern-image-check",
         "description": "WordPress plugin that verifies the Content Credentials (C2PA) of uploaded images, audio and text and shows the result in the Media Library.",
-        "pushed_at": "2026-11-13T10:35:57Z",
+        "pushed_at": "2026-11-23T13:51:57Z",
         "stars": 0,
         "query_name": "C2PA audio implementations"
       },
@@ -611,90 +555,146 @@
         "full_name": "Redo-San/RedoSan-Authenticity",
         "url": "https://github.com/Redo-San/RedoSan-Authenticity",
         "description": "Beta tool for embedding and verifying digital authenticity in images, audio, and video using watermarks, C2PA, and steganography.",
-        "pushed_at": "2026-11-16T09:31:55Z",
+        "pushed_at": "2026-11-23T13:45:11Z",
         "stars": 1,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "wiltodelta/ComfyUI-remove-ai-watermarks",
+        "url": "https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks",
+        "description": "ComfyUI nodes to detect AI provenance, remove watermarks from images, video, and audio, strip metadata, and inpaint masked regions",
+        "pushed_at": "2026-11-23T07:16:04Z",
+        "stars": 35,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "lars-1987/metastrip",
+        "url": "https://github.com/lars-1987/metastrip",
+        "description": "Strip metadata, C2PA Content Credentials and AI markers from photos, PDFs, Office docs, video and audio. 100% in your browser, no uploads.",
+        "pushed_at": "2026-11-22T01:11:22Z",
+        "stars": 12,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "ByteFlipper-58/nomark-media-bot",
+        "url": "https://github.com/ByteFlipper-58/nomark-media-bot",
+        "description": "Serverless Telegram bot on Modal for stripping AI watermarks (SynthID, visible logos) & C2PA/EXIF metadata from photos, videos, audio, albums, ZIPs, and text — Clean Architecture, async I/O, EN/RU.",
+        "pushed_at": "2026-11-21T23:31:56Z",
+        "stars": 0,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "cbarange/isitai",
+        "url": "https://github.com/cbarange/isitai",
+        "description": "Local, offline check for proof or signals that a text, image, audio, video or PDF was made by AI (C2PA, IPTC, generator metadata). Work in progress.",
+        "pushed_at": "2026-11-21T09:09:10Z",
+        "stars": 0,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "VanguardArts/metascrub",
+        "url": "https://github.com/VanguardArts/metascrub",
+        "description": "Byte-safe audio metadata hygiene CLI — inspect, strip provenance metadata (comments, lyrics, C2PA manifests, origin URLs), re-tag credits, clean titles. MP3 & WAV. Never re-encodes audio.",
+        "pushed_at": "2026-11-20T23:35:57Z",
+        "stars": 2,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "bitof-yash/deepfake-provenance-engine",
+        "url": "https://github.com/bitof-yash/deepfake-provenance-engine",
+        "description": "Deepfake detection with C2PA provenance routing: wav2vec2 audio/video detectors, cross-dataset tested on FakeAVCeleb",
+        "pushed_at": "2026-11-20T12:05:10Z",
+        "stars": 1,
+        "query_name": "C2PA audio implementations"
+      },
+      {
+        "full_name": "nexonic-technologies/Scruvix",
+        "url": "https://github.com/nexonic-technologies/Scruvix",
+        "description": "Scruvix inspects and removes metadata and C2PA Content Credentials from images, audio, video, and PDFs. Offline and open source for Windows, macOS, Linux, and Android.",
+        "pushed_at": "2026-11-19T23:52:44Z",
+        "stars": 0,
         "query_name": "C2PA audio implementations"
       }
     ],
     "General audio provenance projects": [
       {
-        "full_name": "clockgrove/assetgrove",
-        "url": "https://github.com/clockgrove/assetgrove",
-        "description": "Game asset generation (sprites, animation, video, audio, 3D) through generation models, handed to a game's own asset pipeline with provenance",
-        "pushed_at": "2026-11-16T14:39:11Z",
-        "stars": 1,
+        "full_name": "wiltodelta/remove-ai-watermarks",
+        "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+        "description": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.",
+        "pushed_at": "2026-11-23T18:02:53Z",
+        "stars": 6490,
         "query_name": "General audio provenance projects"
       },
       {
-        "full_name": "kyorohiro/tetorica-soundchip-native",
-        "url": "https://github.com/kyorohiro/tetorica-soundchip-native",
-        "description": "A collection of retro sound-chip C/C++ sources, native adapters, and WASM build recipes, with licenses and provenance documented. For games, synths, and audio tools.",
-        "pushed_at": "2026-11-16T08:10:34Z",
+        "full_name": "LJY0317/ScribeFlow",
+        "url": "https://github.com/LJY0317/ScribeFlow",
+        "description": "Resumable audio transcription CLI with Google Drive support and SHA-256 provenance",
+        "pushed_at": "2026-11-23T14:57:03Z",
         "stars": 0,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "ndung768/YouAudioLab",
+        "url": "https://github.com/ndung768/YouAudioLab",
+        "description": "YouAudioLab is an open-source platform for building reproducible YouTube-derived audio–text datasets while retaining source-video metadata and processing provenance. ",
+        "pushed_at": "2026-11-23T14:49:15Z",
+        "stars": 0,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "provemark/tracefern-image-check",
+        "url": "https://github.com/provemark/tracefern-image-check",
+        "description": "WordPress plugin that verifies the Content Credentials (C2PA) of uploaded images, audio and text and shows the result in the Media Library.",
+        "pushed_at": "2026-11-23T13:51:57Z",
+        "stars": 0,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "pmozil/music-ai-spectra",
+        "url": "https://github.com/pmozil/music-ai-spectra",
+        "description": "Rpository containing scripts for comparing audio clips agains FakeMusicCaps dataset to check for ai provenance",
+        "pushed_at": "2026-11-23T11:51:44Z",
+        "stars": 0,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "wiltodelta/ComfyUI-remove-ai-watermarks",
+        "url": "https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks",
+        "description": "ComfyUI nodes to detect AI provenance, remove watermarks from images, video, and audio, strip metadata, and inpaint masked regions",
+        "pushed_at": "2026-11-23T07:16:04Z",
+        "stars": 35,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "codaki-apps/media3-ffmpeg-android",
+        "url": "https://github.com/codaki-apps/media3-ffmpeg-android",
+        "description": "Reproducible Android build of Media3's FFmpeg audio decoder (AC-3, E-AC-3, DTS only; LGPL FFmpeg from ffmpeg.org, pinned; 3 ABIs, 16 KB pages) with build provenance",
+        "pushed_at": "2026-11-22T10:13:56Z",
+        "stars": 0,
+        "query_name": "General audio provenance projects"
+      },
+      {
+        "full_name": "VanguardArts/metascrub",
+        "url": "https://github.com/VanguardArts/metascrub",
+        "description": "Byte-safe audio metadata hygiene CLI — inspect, strip provenance metadata (comments, lyrics, C2PA manifests, origin URLs), re-tag credits, clean titles. MP3 & WAV. Never re-encodes audio.",
+        "pushed_at": "2026-11-20T23:35:57Z",
+        "stars": 2,
         "query_name": "General audio provenance projects"
       },
       {
         "full_name": "ikshayer/shotwright",
         "url": "https://github.com/ikshayer/shotwright",
         "description": "Local, agent-operated pipeline for CCTV analog-horror video: FLUX stills → TRELLIS + Blender scenes → MiniMax H3 audiovisual candidates → tape-degrade post, with local Qwen2.5-Omni joint audio+video review. Python/FastAPI, job queue, provenance receipts, publication-blocker checks.",
-        "pushed_at": "2026-11-16T16:50:35Z",
+        "pushed_at": "2026-11-20T20:24:37Z",
         "stars": 0,
         "query_name": "General audio provenance projects"
       },
       {
-        "full_name": "docxology/steganographer",
-        "url": "https://github.com/docxology/steganographer",
-        "description": "Rust workspace for tamper-evident media — embeds BLAKE3 hashes, Ed25519 signatures, and visible QR watermarks into live video and audio via LSB, DCT, and spread-spectrum steganography. Crates for the core library, CLI, GStreamer and an Axum dashboard, with a test suite and real-time webcam verification.",
-        "pushed_at": "2026-11-16T05:53:18Z",
-        "stars": 2,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "CSOAI-ORG/deepfake-detector-mcp",
-        "url": "https://github.com/CSOAI-ORG/deepfake-detector-mcp",
-        "description": "🔌 Lets an MCP client analyze images, videos, and audio for deepfake manipulation artifacts. Checks metadata, provenance chains, and synthesis indicators.",
-        "pushed_at": "2026-11-16T02:17:51Z",
+        "full_name": "vdarshu/audio-provenance-pipeline",
+        "url": "https://github.com/vdarshu/audio-provenance-pipeline",
+        "description": "audio-provenance-pipeline",
+        "pushed_at": "2026-11-20T20:03:31Z",
         "stars": 0,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "wiltodelta/remove-ai-watermarks",
-        "url": "https://github.com/wiltodelta/remove-ai-watermarks",
-        "description": "Remove visible and invisible AI watermarks from images and video, and AI provenance metadata from images, video, and audio. Python library, CLI, and agent skill for SynthID, C2PA, EXIF, IPTC, XMP, and common generative-AI marks. By Victor Kuznetsov.",
-        "pushed_at": "2026-11-16T01:11:21Z",
-        "stars": 6411,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "ppiiyo/EchoSign-Trust-Protocol",
-        "url": "https://github.com/ppiiyo/EchoSign-Trust-Protocol",
-        "description": "Concept product for audio integrity / provenance. Not a certified deepfake detector.",
-        "pushed_at": "2026-11-15T22:47:30Z",
-        "stars": 1,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "Nightingale2494/Spectra-",
-        "url": "https://github.com/Nightingale2494/Spectra-",
-        "description": "SPECTRA is a local-first AI audio forensics and signal-processing workstation that inspects cryptographic provenance (C2PA & container metadata), neural-vocoder spectral fingerprints (`1–8 kHz` fakeprints), and time-localized AI music signatures (`SONICS SpecTTTra`). ",
-        "pushed_at": "2026-11-15T14:27:12Z",
-        "stars": 0,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "giovannaloro/esper-mcp",
-        "url": "https://github.com/giovannaloro/esper-mcp",
-        "description": "Local-first MCP server for evidence-led image, video and audio OSINT investigations, with composable analysis tools and traceable provenance.",
-        "pushed_at": "2026-11-15T11:48:32Z",
-        "stars": 0,
-        "query_name": "General audio provenance projects"
-      },
-      {
-        "full_name": "HarperZ9/gather",
-        "url": "https://github.com/HarperZ9/gather",
-        "description": "Collects research material from web pages, papers, APIs, PDFs, scans, audio and video into a local corpus where every item records its source, method and hash.",
-        "pushed_at": "2026-11-15T10:23:58Z",
-        "stars": 6,
         "query_name": "General audio provenance projects"
       }
     ]
@@ -707,6 +707,7 @@
     "Angela-DAngelo/Traditional-vs-Modern-Audio-Watermarking",
     "Azhd/veritas-engine",
     "Blimp3/provenance-lens-extension",
+    "ByteFlipper-58/nomark-media-bot",
     "CSOAI-ORG/deepfake-detector-mcp",
     "Ch-israr/clearmark",
     "ChipulaCollins/Lysen_audio_provenance",
@@ -721,6 +722,7 @@
     "Hitchhikers-Guide-to-the-Galaxy/wiki-plugin-hear",
     "Kennmarq-com/comfyui-kennmarq",
     "Kennmarq-com/kennmarq-agent-kit",
+    "LJY0317/ScribeFlow",
     "Nightingale2494/Spectra-",
     "Original-Pictures/soft-bindings-benchmark",
     "Redo-San/RedoSan-Authenticity",
@@ -740,6 +742,7 @@
     "clockgrove/assetforge",
     "clockgrove/assetgrove",
     "cocombee/AlQuran-OpenSource",
+    "codaki-apps/media3-ffmpeg-android",
     "codemyriad/cassini-format",
     "cyanheads/art-institute-chicago-mcp-server",
     "ddpicc/metadata-fields",
@@ -765,9 +768,11 @@
     "mcp-tool-shop-org/comfy-headless",
     "mgcrea/swift-audio-watermark",
     "msmenzyk/mtl-c2pa-ableton",
+    "muclanger/kz-verify",
     "navaneethakrishnang273-max/audioseal_-steganographic-watermarker",
     "ndung768/YouAudioLab",
     "nel349/pod",
+    "nexonic-technologies/Scruvix",
     "norbert351/merit",
     "not-Kami/GhostMeta",
     "perandre/zotero-audio",
@@ -784,9 +789,11 @@
     "themankindproject/audiofp",
     "tuckn/tkn_audio_transcriber",
     "ubukhari/agent-disclosure",
+    "vdarshu/audio-provenance-pipeline",
     "vitor-delgallo/provenance-kit",
     "wachin/song-chord-lyrics-analyzer",
     "waikato-llm/audio-dataset-converter-audioseal",
+    "wiltodelta/ComfyUI-remove-ai-watermarks",
     "wiltodelta/remove-ai-watermarks",
     "zuemen/agent-passport"
   ]
